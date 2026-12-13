@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | LUMIÈRE PHOTOGRAPHY</title>
+
+    <meta name="description" content="LUMIÈRE PHOTOGRAPHYへのお問い合わせページです。撮影のご依頼やご相談はこちらからお問い合わせください。">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                LUMIÈRE
+                <span>PHOTOGRAPHY</span>
+            </a>
+
+            <button class="menu-button" id="menuButton"
+                aria-label="メニューを開く"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="works.html">WORKS</a>
+                <a href="index.html#service">SERVICE</a>
+                <a href="contact.html" class="current">CONTACT</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85"
+                alt="自然光が差し込む上品なインテリア空間"
+            >
+        </div>
+
+        <div class="contact-hero-content">
+            <span class="contact-eyebrow">LET'S TALK ABOUT YOUR STORY</span>
+            <h1>Contact</h1>
+            <p>お問い合わせ</p>
+        </div>
+
+        <div class="contact-hero-number">04 / CONTACT</div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="contact-intro">
+
+        <div class="contact-intro-inner">
+
+            <span class="section-label">GET IN TOUCH</span>
+
+            <h2>
+                Let's create<br>
+                something beautiful.
+            </h2>
+
+            <p>
+                撮影のご依頼やご相談など、<br>
+                お気軽にお問い合わせください。<br>
+                あなたの大切な瞬間を、写真というかたちに残す<br>
+                お手伝いをさせていただきます。
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-information">
+
+        <div class="contact-info-inner">
+
+            <div class="contact-info-heading">
+                <span class="section-label">INFORMATION</span>
+                <h2>Before Contact</h2>
+                <p>お問い合わせの前にご確認ください。</p>
+            </div>
+
+            <div class="contact-info-content">
+
+                <div class="contact-info-item">
+                    <span>01</span>
+                    <div>
+                        <h3>ご返信について</h3>
+                        <p>
+                            お問い合わせいただいた内容を確認後、
+                            通常2〜3営業日以内にご返信いたします。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <span>02</span>
+                    <div>
+                        <h3>撮影のご依頼について</h3>
+                        <p>
+                            ご希望の撮影内容や日時、撮影場所など、
+                            可能な範囲で詳しくご記入ください。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <span>03</span>
+                    <div>
+                        <h3>ご相談について</h3>
+                        <p>
+                            撮影についてのご質問やご相談だけでも
+                            お気軽にお問い合わせください。
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+    <section class="contact-form-section">
+
+        <div class="contact-form-inner">
+
+            <div class="contact-form-heading">
+                <span class="section-label">CONTACT FORM</span>
+                <h2>Send a Message</h2>
+                <p>下記フォームに必要事項をご入力ください。</p>
+            </div>
+
+
+            <form id="contactForm" class="contact-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="name">
+                            お名前
+                            <span class="required">必須</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="山田 花子"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            メールアドレス
+                            <span class="required">必須</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="category">
+                        お問い合わせ種別
+                        <span class="required">必須</span>
+                    </label>
+
+                    <select id="category" name="category" required>
+                        <option value="" disabled selected>
+                            選択してください
+                        </option>
+
+                        <option value="撮影のご依頼">
+                            撮影のご依頼
+                        </option>
+
+                        <option value="撮影についてのご相談">
+                            撮影についてのご相談
+                        </option>
+
+                        <option value="料金について">
+                            料金について
+                        </option>
+
+                        <option value="その他">
+                            その他
+                        </option>
+                    </select>
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">
+                            ご希望の撮影日
+                        </label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">
+                            ご希望の撮影場所
+                        </label>
+
+                        <input
+                            type="text"
+                            id="location"
+                            name="location"
+                            placeholder="例：静岡県浜松市"
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="message">
+                        お問い合わせ内容
+                        <span class="required">必須</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="8"
+                        placeholder="お問い合わせ内容をご入力ください。"
+                        required
+                    ></textarea>
+                </div>
+
+
+                <div class="form-privacy">
+                    <label class="privacy-check">
+                        <input type="checkbox" id="privacy" required>
+                        <span>
+                            個人情報の取り扱いについて同意します。
+                        </span>
+                    </label>
+                </div>
+
+
+                <button type="submit" class="submit-button">
+                    <span>SEND MESSAGE</span>
+                    <span class="submit-arrow">→</span>
+                </button>
+
+                <p class="form-note">
+                    ※このフォームはデザイン用のサンプルです。
+                    実際の送信には別途フォーム送信サービスとの連携が必要です。
+                </p>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING -->
+    <section class="contact-closing">
+
+        <span class="section-label">THANK YOU</span>
+
+        <h2>
+            I look forward to<br>
+            hearing from you.
+        </h2>
+
+        <p>
+            あなたからのお問い合わせをお待ちしております。
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <a href="index.html" class="footer-logo">
+                LUMIÈRE
+                <span>PHOTOGRAPHY</span>
+            </a>
+
+            <div class="footer-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="works.html">WORKS</a>
+                <a href="index.html#service">SERVICE</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 LUMIÈRE PHOTOGRAPHY. ALL RIGHTS RESERVED.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="main.js" defer></script>
+    <script src="contact.js" defer></script>
+
+</body>
+</html>

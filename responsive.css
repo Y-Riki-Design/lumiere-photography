@@ -1,0 +1,370 @@
+@media screen and (max-width: 1024px) {
+
+    .section {
+        padding: 120px 7%;
+    }
+
+    .nav {
+        gap: 20px;
+    }
+
+    .nav a {
+        font-size: 8px;
+    }
+
+    .concept-container {
+        gap: 7%;
+    }
+
+    .concept-images {
+        height: 550px;
+    }
+
+    .about-container {
+        gap: 8%;
+    }
+
+    .about-image {
+        height: 550px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 25px;
+    }
+
+    .service-item > img {
+        height: 400px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .section {
+        padding: 100px 6%;
+    }
+
+    /* HEADER */
+
+    .header {
+        height: 80px;
+        padding: 0 6%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .menu-button {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+        width: 42px;
+        height: 42px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        z-index: 110;
+    }
+
+    .menu-button span {
+        width: 27px;
+        height: 1px;
+        background: #fff;
+        transition: transform .3s, width .3s;
+    }
+
+    .menu-button.active span:first-child {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+    .menu-button.active span:last-child {
+        transform: translateY(-4px) rotate(-45deg);
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: #f4f2ed;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        transition: right .4s ease;
+        z-index: 105;
+    }
+
+    .nav.active {
+        right: 0;
+    }
+
+    .nav a {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+
+    .nav .nav-contact {
+        border-color: #999;
+        padding: 15px 40px;
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: 600px;
+        height: 90svh;
+    }
+
+    .hero-image {
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        left: 7%;
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 10vw, 68px);
+    }
+
+    .hero-subtitle {
+        font-size: 8px;
+    }
+
+    .hero-description {
+        font-size: 10px;
+    }
+
+    .hero-bottom {
+        bottom: 30px;
+        font-size: 7px;
+    }
+
+    .scroll-line {
+        height: 40px;
+        bottom: -30px;
+    }
+
+    /* CONCEPT */
+
+    .concept-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        margin-top: 60px;
+    }
+
+    .concept-images {
+        height: 480px;
+    }
+
+    .concept-img-main {
+        width: 78%;
+        height: 85%;
+    }
+
+    .concept-img-sub {
+        width: 48%;
+        height: 45%;
+        border-width: 8px;
+    }
+
+    .concept-text {
+        padding: 0;
+    }
+
+    .en-title {
+        font-size: 48px;
+    }
+
+    .concept-text h2 {
+        font-size: 14px;
+    }
+
+    /* WORKS */
+
+    .section-heading {
+        margin-bottom: 50px;
+    }
+
+    .section-en-title {
+        font-size: 35px;
+    }
+
+    .works-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 45px 15px;
+    }
+
+    .work-large {
+        height: 350px;
+    }
+
+    .work-small {
+        height: 250px;
+        margin-top: 65px;
+    }
+
+    .work-info {
+        padding-top: 12px;
+    }
+
+    .work-info h3 {
+        font-size: 23px;
+    }
+
+    .work-info span {
+        font-size: 7px;
+    }
+
+    .view-all {
+        margin-top: 70px;
+    }
+
+    /* ABOUT */
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        margin-top: 60px;
+    }
+
+    .about-image {
+        height: 480px;
+        width: 85%;
+    }
+
+    .about-content h2 {
+        font-size: 75px;
+    }
+
+    /* SERVICE */
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 15px;
+    }
+
+    .service-item > img {
+        height: 250px;
+    }
+
+    .service-info h3 {
+        font-size: 24px;
+    }
+
+    .service-info p {
+        font-size: 9px;
+    }
+
+    /* NEWS */
+
+    .news-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    .news-item {
+        grid-template-columns: 90px 1fr 15px;
+        gap: 12px;
+        padding: 22px 5px;
+    }
+
+    .news-item time {
+        font-size: 9px;
+    }
+
+    .news-category {
+        display: none;
+    }
+
+    .news-item p {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+
+    /* CONTACT */
+
+    .contact {
+        min-height: 480px;
+    }
+
+    .contact-content h2 {
+        font-size: 70px;
+    }
+
+    .contact-content > span {
+        font-size: 9px;
+        line-height: 2;
+        padding: 0 10px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 45px;
+        padding: 55px 7%;
+    }
+
+    .footer-right {
+        text-align: left;
+        width: 100%;
+    }
+
+    .footer-nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-right > p {
+        font-size: 7px;
+    }
+}
+
+
+@media screen and (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .concept-images {
+        height: 380px;
+    }
+
+    .work-large {
+        height: 280px;
+    }
+
+    .work-small {
+        height: 210px;
+    }
+
+    .service-item > img {
+        height: 200px;
+    }
+
+    .about-image {
+        height: 400px;
+    }
+
+    .news-item {
+        grid-template-columns: 80px 1fr 12px;
+    }
+}

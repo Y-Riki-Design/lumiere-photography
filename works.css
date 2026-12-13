@@ -1,0 +1,940 @@
+/* =====================================
+   WORKS PAGE
+===================================== */
+
+:root {
+    --works-bg: #f5f2ed;
+    --works-text: #292724;
+    --works-sub: #8c857d;
+    --works-line: #ded9d1;
+}
+
+
+/* =====================================
+   HEADER FIX
+===================================== */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100px;
+    padding: 0 7%;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.header .logo {
+    position: relative;
+    z-index: 110;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    margin-right: auto;
+}
+
+.header .nav {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    width: auto;
+    height: auto;
+    transform: none;
+    visibility: visible;
+    background: transparent;
+    color: #fff;
+}
+
+.header .nav a {
+    color: #fff;
+}
+
+.header .menu-button {
+    display: none;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.works-hero {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    overflow: hidden;
+    background: #ddd8d0;
+}
+
+.works-hero-image {
+    position: absolute;
+    inset: 0;
+}
+
+.works-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    filter: brightness(0.72);
+}
+
+.works-hero-content {
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    transform: translateY(-50%);
+    color: #fff;
+}
+
+.works-hero-label {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.works-hero-content h1 {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(75px, 12vw, 150px);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: 5px;
+}
+
+.works-hero-content p {
+    margin-top: 28px;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.works-hero-number {
+    position: absolute;
+    right: 7%;
+    bottom: 50px;
+    color: #fff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.works-intro {
+    padding: 150px 20px 120px;
+    background: var(--works-bg);
+}
+
+.works-intro-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-label {
+    display: block;
+    color: var(--works-sub);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.works-intro h2 {
+    margin: 30px 0;
+    color: var(--works-text);
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(40px, 6vw, 68px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.works-intro p {
+    color: #77716a;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 2.5;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   WORKS SECTION
+===================================== */
+
+.works-section {
+    padding: 30px 8% 150px;
+    background: var(--works-bg);
+}
+
+
+/* =====================================
+   FILTER
+===================================== */
+
+.works-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 42px;
+    margin-bottom: 65px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--works-line);
+}
+
+.filter-btn {
+    position: relative;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #99928a;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.filter-btn span {
+    margin-left: 5px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 9px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    color: var(--works-text);
+}
+
+.filter-btn::after {
+    position: absolute;
+    bottom: -27px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--works-text);
+    content: "";
+    transition: width 0.35s ease;
+}
+
+.filter-btn.active::after {
+    width: 100%;
+}
+
+
+/* =====================================
+   GALLERY GRID
+===================================== */
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 65px 28px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.work-card {
+    min-width: 0;
+    animation: workFadeIn 0.5s ease both;
+}
+
+.work-card.hidden {
+    display: none;
+}
+
+@keyframes workFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   IMAGE
+===================================== */
+
+.work-image {
+    position: relative;
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    background: #e7e2da;
+}
+
+.work-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.work-card:hover .work-image img {
+    transform: scale(1.045);
+}
+
+
+/* =====================================
+   VIEW PROJECT BUTTON
+===================================== */
+
+.work-view {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    z-index: 2;
+    padding: 14px 18px;
+    border: none;
+    background: rgba(245, 242, 237, 0.95);
+    color: #292724;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(10px);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.work-card:hover .work-view,
+.work-view:focus-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.work-view:hover {
+    background: #292724;
+    color: #fff;
+}
+
+.work-view:focus-visible {
+    outline: 2px solid #292724;
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   WORK INFO
+===================================== */
+
+.work-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 22px;
+}
+
+.work-category {
+    display: block;
+    margin-bottom: 9px;
+    color: #9a9187;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.work-info h3 {
+    margin: 0;
+    color: var(--works-text);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.work-number {
+    padding-top: 4px;
+    color: #a59e95;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.works-contact {
+    padding: 140px 20px;
+    background: #e9e5de;
+    text-align: center;
+}
+
+.works-contact-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.works-contact h2 {
+    margin: 30px 0;
+    color: var(--works-text);
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.works-contact p {
+    color: #77716a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+.works-contact-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 45px;
+    padding: 17px 30px;
+    border: 1px solid #8d857b;
+    color: var(--works-text);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-decoration: none;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.works-contact-button:hover {
+    border-color: var(--works-text);
+    background: var(--works-text);
+    color: #fff;
+}
+
+.works-contact-button span {
+    font-size: 15px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    padding: 70px 8% 30px;
+    background: #292724;
+    color: #f5f2ed;
+}
+
+.footer-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    display: inline-flex;
+    flex-direction: column;
+    color: #f5f2ed;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    letter-spacing: 3px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    margin-top: 8px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 8px;
+    letter-spacing: 4px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 50px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-links a {
+    color: #d0cbc4;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.copyright {
+    margin-top: 25px;
+    color: #88837d;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   PROJECT MODAL
+===================================== */
+
+.project-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: rgba(25, 24, 22, 0.94);
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.4s ease,
+        visibility 0.4s ease;
+}
+
+.project-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.project-modal-content {
+    position: relative;
+    width: min(950px, 100%);
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(25px);
+    transition: transform 0.4s ease;
+}
+
+.project-modal.active .project-modal-content {
+    transform: translateY(0);
+}
+
+.project-modal-image {
+    display: block;
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+.project-modal-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-top: 20px;
+    color: #f5f2ed;
+}
+
+.project-modal-info span {
+    color: #c0ad98;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.project-modal-info h3 {
+    margin: 8px 0 0;
+    color: #f5f2ed;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.project-modal-close {
+    position: absolute;
+    top: -48px;
+    right: 0;
+    width: 38px;
+    height: 38px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-modal-close:hover {
+    transform: rotate(90deg);
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .works-section {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .works-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 55px 25px;
+    }
+
+    .work-image {
+        height: 360px;
+    }
+
+    .header {
+        padding: 0 6%;
+    }
+
+    .header .nav {
+        gap: 20px;
+    }
+
+    .header .nav a {
+        font-size: 8px;
+    }
+}
+
+
+/* =====================================
+   MOBILE HEADER
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        padding: 0 6%;
+        z-index: 100;
+    }
+
+    .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    /* LOGO */
+
+    .header .logo {
+        position: relative;
+        z-index: 110;
+        flex-shrink: 0;
+        margin-right: auto;
+        font-size: 25px;
+    }
+
+    /* HAMBURGER BUTTON */
+
+    .header .menu-button {
+        position: relative;
+        z-index: 120;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 7px;
+        flex-shrink: 0;
+        width: 42px;
+        height: 42px;
+        margin: 0 0 0 auto;
+        padding: 0;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .header .menu-button span {
+        display: block;
+        width: 27px;
+        height: 1px;
+        background: #fff;
+        transition:
+            transform 0.3s ease,
+            background 0.3s ease;
+    }
+
+    /* OPEN ANIMATION */
+
+    .header .menu-button.active span:first-child {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+    .header .menu-button.active span:last-child {
+        transform: translateY(-4px) rotate(-45deg);
+    }
+
+    /* NAVIGATION */
+
+    .header .nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        padding: 0;
+        background: #f4f2ed;
+        color: #292724;
+        z-index: 105;
+        transform: translateX(100%);
+        visibility: hidden;
+        transition:
+            transform 0.4s ease,
+            visibility 0.4s ease;
+    }
+
+    .header .nav.active {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .header .nav a {
+        color: #292724;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+
+    .header .nav .nav-contact {
+        border-color: #999;
+        padding: 15px 40px;
+    }
+
+    /* CLOSE BUTTON COLOR */
+
+    .header .menu-button.active span {
+        background: #292724;
+    }
+
+    /* SCROLL LOCK */
+
+    body.menu-open {
+        overflow: hidden;
+    }
+
+
+    /* =================================
+       HERO
+    ================================= */
+
+    .works-hero {
+        height: 500px;
+    }
+
+    .works-hero-content {
+        left: 8%;
+    }
+
+    .works-hero-content h1 {
+        font-size: 85px;
+    }
+
+
+    /* =================================
+       INTRODUCTION
+    ================================= */
+
+    .works-intro {
+        padding: 100px 20px 80px;
+    }
+
+    .works-intro h2 {
+        font-size: 45px;
+    }
+
+    .works-intro p {
+        font-size: 11px;
+        line-height: 2.3;
+    }
+
+
+    /* =================================
+       WORKS SECTION
+    ================================= */
+
+    .works-section {
+        padding: 20px 5% 100px;
+    }
+
+
+    /* =================================
+       FILTER
+    ================================= */
+
+    .works-filter {
+        justify-content: flex-start;
+        gap: 25px;
+        margin-bottom: 40px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 20px;
+    }
+
+    .filter-btn {
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .filter-btn::after {
+        bottom: -22px;
+    }
+
+
+    /* =================================
+       GALLERY
+    ================================= */
+
+    .works-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 15px;
+    }
+
+    .work-image {
+        height: 300px;
+    }
+
+    .work-view {
+        right: 10px;
+        bottom: 10px;
+        padding: 11px 12px;
+        font-size: 8px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .work-info {
+        padding-top: 15px;
+    }
+
+    .work-info h3 {
+        font-size: 20px;
+    }
+
+    .work-category {
+        font-size: 8px;
+    }
+
+
+    /* =================================
+       CONTACT
+    ================================= */
+
+    .works-contact {
+        padding: 100px 20px;
+    }
+
+
+    /* =================================
+       FOOTER
+    ================================= */
+
+    .footer {
+        padding: 60px 7% 25px;
+    }
+
+
+    /* =================================
+       MODAL
+    ================================= */
+
+    .project-modal {
+        padding: 20px;
+    }
+
+    .project-modal-image {
+        max-height: 65vh;
+    }
+
+    .project-modal-info h3 {
+        font-size: 25px;
+    }
+
+    .project-modal-close {
+        top: -40px;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .works-hero {
+        height: 420px;
+    }
+
+    .works-hero-content h1 {
+        font-size: 68px;
+    }
+
+    .works-hero-content p {
+        font-size: 11px;
+    }
+
+    .works-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .work-image {
+        height: 420px;
+    }
+
+    .work-view {
+        right: 15px;
+        bottom: 15px;
+        padding: 13px 16px;
+        font-size: 9px;
+    }
+
+    .work-info h3 {
+        font-size: 24px;
+    }
+
+    .works-contact h2 {
+        font-size: 48px;
+    }
+
+    .footer-links {
+        gap: 20px;
+    }
+}
